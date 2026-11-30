@@ -1,64 +1,99 @@
-<h2 align="left">Hi There <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">, I'm Vipul Chauhan</h2>
-<h4 align="left">Senior Software Engineer and Passionate Coder</h4>
+<!-- ============ BANNER ============ -->
+<div align="center">
 
-[![Website](https://img.shields.io/website?label=LinkedIn&style=for-the-badge&url=https%3A%2F%2Fcodestackr.com)](https://www.linkedin.com/in/vipul-chauhan2420/)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:203a43,100:2c5364&text=Vipul%20Chauhan&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Senior%20Software%20Engineer%20%C2%B7%20Aspiring%20Software%20Architect&descSize=18&descAlignY=60&animation=fadeIn" alt="Vipul Chauhan banner" />
 
-<!-- - 🔭 Most Recent Project [BotsApp](https://github.com/Prince-Mendiratta/BotsApp) -->
+<a href="https://github.com/vipulchauhan24">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi+there!+%F0%9F%91%8B+I'm+Vipul;Building+scalable+web+apps+with+TypeScript;Currently+studying+System+Design+%26+Architecture;Goal%3A+Software+Architect+%F0%9F%8F%97%EF%B8%8F" alt="Typing intro" />
+</a>
 
-- Currently learning **System Design and Software Architecture**.
-- Aiming to become **Software Architect**.
+<br/><br/>
 
-<!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=Prince-Mendiratta" alt="Vipul" /> </p> -->
+<a href="https://www.linkedin.com/in/vipul-chauhan2420/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/vipulchauhan24?tab=followers"><img src="https://img.shields.io/github/followers/vipulchauhan24?style=for-the-badge&logo=github&label=Followers&color=181717" alt="Followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=vipulchauhan24&style=for-the-badge&color=2c5364&label=Profile+views" alt="Profile views" />
 
-## 🛠️ Worked with
+</div>
 
-### 👨‍💻 Languages
+<br/>
 
-<p>
-      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" height="24">
-      <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" height="24">
-      <img alt="Python" src="https://img.shields.io/badge/Python-14354C.svg?style=for-the-badge&logo=python&logoColor=white" height="24">
-      <img alt="SQL" src="https://custom-icon-badges.herokuapp.com/badge/SQL-025E8C.svg?style=for-the-badge&logo=database&logoColor=white" height="24">
-</p>
+## 🚀 What I'm up to
 
-### 🧰 Frameworks and libraries
+| | |
+|---|---|
+| 🔭 **Building** | An AI toolkit and my personal site on **Next.js** (static export) |
+| 🌱 **Learning** | **System Design** and **Software Architecture** |
+| 🎯 **Aiming for** | **Software Architect** |
+| ⚡ **Strengths** | Full-stack TypeScript, React ecosystems, Node.js APIs, cloud deployments |
 
-<p>
-    <img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D.svg?style=for-the-badge&logo=node.js&logoColor=white" height="24">
-    <img alt="Express.js" src="https://img.shields.io/badge/Express.js-404d59.svg?style=for-the-badge&logo=express&logoColor=white" height="24">
-    <img alt="React" src="https://img.shields.io/badge/React-20232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" height="24">
-    <img alt="Redux" src="https://img.shields.io/badge/Redux-593D88.svg?style=for-the-badge&logo=redux&logoColor=white" height="24">
-    <img alt="Next JS" src="https://img.shields.io/badge/Next.js-000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white" height="24">
-    <img alt="Vue" src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D" height="24">
-    <img alt="Material Design" src="https://img.shields.io/badge/Material%20Design-0081CB.svg?style=for-the-badge&logo=material-design&logoColor=white" height="24">
-    <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" height="24">
-    <img alt="Styled Component" src="https://img.shields.io/badge/styled--components-DB7093.svg?style=for-the-badge&logo=styled-components&logoColor=white" height="24">
-</p>
+<br/>
 
-### 🗄️ Databases and cloud hosting
+## 🛠️ Tech Stack
 
-<p>
-    <img alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-4ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" height="24">
-    <img alt="PostgreSQL" src ="https://img.shields.io/badge/PostgreSQL-316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" height="24">
-    <img alt="Docker" src="https://img.shields.io/badge/-Docker-175DDC?style=for-the-badge&logo=docker&logoColor=white" height="24">
-    <img alt="Amazon AWS" src="https://img.shields.io/badge/Amazon_AWS-FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white" height="24">
-    <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-327FC7.svg?style=for-the-badge&logo=github&logoColor=white" height="24">
-</p>
+<div align="center">
 
-### 💻 Software and tools
+**Languages**
 
-<p>
-    <img alt="Git" src="https://img.shields.io/badge/Git-F05033.svg?style=for-the-badge&logo=git&logoColor=white" height="24">
-    <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2671E5.svg?style=for-the-badge&logo=github%20actions&logoColor=white" height="24">
-    <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" height="24">
-    <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-F37626.svg?style=for-the-badge&logo=ubuntu&logoColor=white" height="24"
-    <img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" height="24">
-</p>
+<img src="https://skillicons.dev/icons?i=ts,js,py,html,css&theme=dark" alt="Languages" />
 
-<hr />
+**Frontend**
 
-<img align="center" src="https://readme-stats-nine-mauve.vercel.app/api?username=vipulchauhan24&show_icons=true&theme=dark#gh-dark-mode-only&include_all_commits=true&cache_seconds=7200" alt="vipul chauhan's github stats" /> 
-<img align="center" src="https://readme-stats-nine-mauve.vercel.app/api/top-langs/?username=vipulchauhan24&langs_count=8&layout=compact&show_icons=true&theme=dark#gh-dark-mode-only&hide=C"/>
+<img src="https://skillicons.dev/icons?i=react,redux,nextjs,vue,tailwind,styledcomponents,materialui&theme=dark" alt="Frontend" />
 
-<!-- ## Top projects I've created/contributed to
-<img align="center" src="https://readme-stats-nine-mauve.vercel.app/api/pin/?username=Prince-Mendiratta&repo=BotsApp&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&show_owner=true&text_color=FFFFFF" alt="BotsApp" />  -->
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&theme=dark" alt="Backend and databases" />
+
+**Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,ubuntu&theme=dark" alt="Cloud and DevOps" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" alt="Tools" />
+
+</div>
+
+<br/>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://readme-stats-nine-mauve.vercel.app/api?username=vipulchauhan24&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&border_radius=12&cache_seconds=7200" alt="GitHub stats" />
+<img height="180" src="https://readme-stats-nine-mauve.vercel.app/api/top-langs/?username=vipulchauhan24&langs_count=8&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&hide=C" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=vipulchauhan24&theme=tokyonight&hide_border=true&border_radius=12" alt="Streak stats" />
+
+<br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=vipulchauhan24&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="Contribution graph" />
+
+</div>
+
+<br/>
+
+## 📌 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/vipulchauhan24/ai-toolkit">
+  <img src="https://readme-stats-nine-mauve.vercel.app/api/pin/?username=vipulchauhan24&repo=ai-toolkit&theme=tokyonight&hide_border=true&border_radius=12" alt="ai-toolkit" />
+</a>
+<a href="https://github.com/vipulchauhan24/my-design-system">
+  <img src="https://readme-stats-nine-mauve.vercel.app/api/pin/?username=vipulchauhan24&repo=my-design-system&theme=tokyonight&hide_border=true&border_radius=12" alt="my-design-system" />
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:2c5364,50:203a43,100:0f2027&section=footer" alt="footer" />
+
+<sub>Thanks for stopping by. If something here caught your eye, let's connect. ⭐</sub>
+
+</div>
