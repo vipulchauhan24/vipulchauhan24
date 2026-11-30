@@ -11,7 +11,7 @@
 
 <a href="https://www.linkedin.com/in/vipul-chauhan2420/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/vipulchauhan24?tab=followers"><img src="https://img.shields.io/github/followers/vipulchauhan24?style=for-the-badge&logo=github&label=Followers&color=181717" alt="Followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=vipulchauhan24&style=for-the-badge&color=2c5364&label=Profile+views" alt="Profile views" />
+<!-- <img src="https://komarev.com/ghpvc/?username=vipulchauhan24&style=for-the-badge&color=2c5364&label=Profile+views" alt="Profile views" /> -->
 
 </div>
 
