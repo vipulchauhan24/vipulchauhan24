@@ -69,24 +69,28 @@
 
 <br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=vipulchauhan24&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="Contribution graph" />
+<!-- <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=vipulchauhan24&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="Contribution graph" /> -->
 
 </div>
 
 <br/>
 
-## 📌 Featured Projects
 
-<div align="center">
+
+<!-- ## 📌 Featured Projects -->
+<!-- <div align="center"> -->
 
 <!-- <a href="https://github.com/vipulchauhan24/ai-toolkit">
   <img src="https://readme-stats-nine-mauve.vercel.app/api/pin/?username=vipulchauhan24&repo=ai-toolkit&theme=tokyonight&hide_border=true&border_radius=12" alt="ai-toolkit" />
-</a> -->
+</a>
 <a href="https://github.com/vipulchauhan24/my-design-system">
   <img src="https://readme-stats-nine-mauve.vercel.app/api/pin/?username=vipulchauhan24&repo=my-design-system&theme=tokyonight&hide_border=true&border_radius=12" alt="my-design-system" />
 </a>
+<a href="https://github.com/vipulchauhan24/ai-toolkit">
+  <img src="https://readme-stats-nine-mauve.vercel.app/api/pin/?username=vipulchauhan24&repo=ai-toolkit&theme=tokyonight&hide_border=true&border_radius=12" alt="ai-toolkit" />
+</a> -->
 
-</div>
+<!-- </div> -->
 
 <br/>
 
